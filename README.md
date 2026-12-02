@@ -1,7 +1,7 @@
 ## 😃 About me
 
-I am a graduating **Computer Science** student from **De La Salle University**.
-My journey (so far) has taken me from training and testing models for the Philippines' top FinTech unicorn to building and maintaining payment orchestration engines for a global banking leader.
+I hold a **BSc in Computer Science** from **De La Salle University**.
+My journey so far has taken me from training and testing models for the Philippines' top FinTech unicorn to building and maintaining payment orchestration engines for a global banking leader.
 
 ---
 
